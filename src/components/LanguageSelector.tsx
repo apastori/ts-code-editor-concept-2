@@ -1,5 +1,5 @@
 import React, { type JSX, useEffect, useRef, useState } from 'react'
-import { LANGUAGE_VERSIONS } from '../constants'
+import { LANGUAGE_VERSIONS } from '../constants/constants'
 import type { languages } from '../types/languages'
 import {
   Button,

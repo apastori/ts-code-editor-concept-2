@@ -1,5 +1,5 @@
 import type { PistonRunResult } from './PistonRunResult'
 
-export interface PistonResponse {
+export interface PistonExecuteCodeResponse {
   run: PistonRunResult
 }

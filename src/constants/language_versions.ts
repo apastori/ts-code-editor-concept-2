@@ -1,4 +1,4 @@
-import type { LanguageVersions } from './types/languageVersions'
+import type { LanguageVersions } from '../types/languageVersions'
 
 export const LANGUAGE_VERSIONS: LanguageVersions = {
   javascript: '18.15.0',

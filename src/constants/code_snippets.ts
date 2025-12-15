@@ -1,4 +1,4 @@
-import type { languages } from './types/languages'
+import type { languages } from '../types/languages'
 
 export const CODE_SNIPPETS: Record<languages, string> = {
   javascript:

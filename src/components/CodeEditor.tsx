@@ -1,7 +1,7 @@
 import { Editor, type OnMount } from '@monaco-editor/react'
 import type * as Monaco from 'monaco-editor'
 import { type JSX, useRef, useState } from 'react'
-import { CODE_SNIPPETS } from '../constants'
+import { CODE_SNIPPETS } from '../constants/constants'
 import type { languages } from '../types/languages'
 import { CodeResult } from './CodeResult'
 import { Copyright } from './Copyright'
@@ -58,8 +58,8 @@ const CodeEditor = (): JSX.Element => {
                   enabled: false
                 }
               }}
-              height="60vh"
-              theme="vs-dark"
+              height='60vh'
+              theme='vs-dark'
               language={language}
               defaultValue={CODE_SNIPPETS[language]}
               onMount={handleEditorMount}
